@@ -106,3 +106,21 @@ golangci-lint run ./...# Lint
 ## Pre-commit Hooks
 
 The project uses extensive pre-commit hooks including golangci-lint, go test, envtest CRD validation, helm lint, and conventional commit message enforcement. All must pass before commit.
+
+## Agent skills
+
+### Issue tracker
+
+GitHub issues on `panteparak/db-provision-operator` via `gh`. See `docs/agents/issue-tracker.md`.
+
+### Triage labels
+
+Default vocabulary: `needs-triage`, `needs-info`, `ready-for-agent`, `ready-for-human`, `wontfix`. See `docs/agents/triage-labels.md`.
+
+### Domain docs
+
+Single-context: `GLOSSARY.md` + `docs/architecture/adr/` at the repo root. See `docs/agents/domain.md`.
+
+### Agents (`.claude/agents/`)
+
+`advisor` (opus, read-only: trade-offs, ADR gate, stuck after two attempts), `architect` (ADRs, CRD/adapter boundaries), `dba` (engine SQL and mechanics), `qa` (red tests per AC), read-only reviewers `go-reviewer`, `security-reviewer`, `helm-k8s-reviewer`. Whoever writes an artifact never validates it.
