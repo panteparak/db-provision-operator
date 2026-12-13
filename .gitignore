@@ -69,3 +69,4 @@ cover*.out
 # Claude Code local state; project skills are shared
 .claude/*
 !.claude/skills/
+!.claude/agents/
